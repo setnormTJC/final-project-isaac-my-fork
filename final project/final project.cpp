@@ -158,6 +158,8 @@ int main()
 {
     //asdfasdfasd
 
+    //A very insightful comment...
+
     knife myKnife = newKnife();
 
     std::cout << "Hello, welcome to my world." << std::endl;
